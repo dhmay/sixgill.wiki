@@ -8,14 +8,12 @@ resources for building and using proteinlet databases is [here](http://noble.gs.
 
 Build a proteinlet database. 
 
-#### arguments: 
-
-##### required:
+#### required arguments:
 
 *   --out: output file
-* list of fastq files containing reads to translate
+* fastq files containing reads to translate
 
-##### optional:
+#### optional arguments:
 
 * --minproteinletlength: minimum length of a proteinlet to keep
 * --minqualscore: minimum base-call quality score over the whole coding sequence
@@ -30,10 +28,52 @@ Build a proteinlet database.
 
 Filter a proteinlet database.
 
+#### required arguments:
+
+*  input database file
+*  --out: output proteinlet database file
+
+#### optional arguments:
+
+*  --minorflength: minimum ORF length
+*  --minaaseqlength: minimum AA sequence length
+*  --minreadcount: minimum read count
+*  --minquality: minimum basecall quality
+*  --minlongesttryppeplen: minimum length of the longest tryptic peptide
+*  --maxproteinlets: maximum number of proteinlets to write
+*  --debug: Enable debug logging
+
 ### sixgill_merge
 
 Merge multiple proteinlet databases into a single database.
 
+#### required arguments:
+
+* database files to merge
+* --out: output file
+
+#### optional arguments:
+
+*  --minorflength: minimum ORF length
+*  --minaaseqlength: minimum AA sequence length
+*  --minqualscore: minimum base-call quality score over the length of the coding sequence
+*  --minreadcount: minimum read count
+*  --minlongesttryppeplen: minimum length of the longest tryptic peptide
+*  --debug:               Enable debug logging
+
 ### sixgill_makefasta
 
 Make a FASTA database containing the sequences (amino acid or nucleotide) from the proteinlets in a proteinlet database.
+
+#### required arguments:
+
+* input database file
+* --out: output fasta file
+
+#### optional arguments:
+
+* --type: type of fasta file to write. Must be one of:
+  * aa: amino acid
+  * ntsingle: a single nucleotide coding sequence for each entry
+  * ntmulti: all coding sequences for each entry
+*  --debug:               Enable debug logging
