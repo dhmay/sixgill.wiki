@@ -1,5 +1,3 @@
-# Sixgill
-
 Sixgill is a tool for using shotgun metagenomics sequencing reads to construct databases of 'proteinlets':
 short protein fragments for database search of LC-MS/MS metaproteomics data. A comprehensive set of 
 resources for building and using proteinlet databases is [here](http://noble.gs.washington.edu/proj/proteinlet/).
