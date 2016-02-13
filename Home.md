@@ -4,6 +4,11 @@ resources for building and using proteinlet databases is [here](http://noble.gs.
 
 ## Commands
 
+* [sixgill_build](#sixgill_build)
+* [sixgill_filter](#sixgill_filter)
+* [sixgill_merge](#sixgill_merge)
+* [sixgill_makefasta](#sixgill_makefasta)
+
 ### sixgill_build
 
 Build a proteinlet database. 
