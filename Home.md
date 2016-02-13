@@ -2,12 +2,18 @@ Sixgill is a tool for using shotgun metagenomics sequencing reads to construct d
 short protein fragments for database search of LC-MS/MS metaproteomics data. A comprehensive set of 
 resources for building and using proteinlet databases is [here](http://noble.gs.washington.edu/proj/proteinlet/).
 
+The main Sixgill command is **sixgill_build**, which builds a proteinlet database from files containing shotgun metagenomic sequencing reads and optional filtering criteria. We have also provided utilities for filtering proteinlet databases, merging multiple databases together, and building FASTA databases from proteinlet databases.
+
+## Database files
+
+Proteinlet databases are tab-delimited files, [bgzipped](http://manpages.ubuntu.com/manpages/raring/man1/bgzip.1.html) because the databases can be quite large. All of the commands described below take these compressed databases as input or produce them as output.
+
 ## Commands
 
-* [sixgill_build](#sixgill_build)
-* [sixgill_filter](#sixgill_filter)
-* [sixgill_merge](#sixgill_merge)
-* [sixgill_makefasta](#sixgill_makefasta)
+* [sixgill_build](#sixgill_build): build a proteinlet database
+* [sixgill_filter](#sixgill_filter): filter a database according to specified criteria
+* [sixgill_merge](#sixgill_merge): merge multiple databases into a single database
+* [sixgill_makefasta](#sixgill_makefasta): make a FASTA database from a proteinlet database
 
 ### sixgill_build
 
