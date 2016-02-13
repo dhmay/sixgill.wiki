@@ -8,6 +8,24 @@ resources for building and using proteinlet databases is [here](http://noble.gs.
 
 Build a proteinlet database. 
 
+#### arguments: 
+
+##### required:
+
+*   --out: output file
+* list of fastq files containing reads to translate
+
+##### optional:
+
+* --minproteinletlength: minimum length of a proteinlet to keep
+* --minqualscore: minimum base-call quality score over the whole coding sequence
+* --minorflength: minimum length of the open reading frame
+*   --minlongesttryppeplen: minimum length of the longest tryptic peptide
+*   --maxreads: stop early if we hit this many reads (for testing)
+*   --minreadcount: minimum read count for each output
+*   --outfasta: output protein fasta database file 
+*   --debug: Enable debug logging
+
 ### sixgill_filter
 
 Filter a proteinlet database.
