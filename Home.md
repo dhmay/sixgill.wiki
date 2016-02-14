@@ -17,7 +17,9 @@ Proteinlet databases are tab-delimited files, [bgzipped](http://manpages.ubuntu.
 
 ### sixgill_build
 
-Build a proteinlet database. 
+Build a proteinlet database and save it to a bgzipped tab-separated value file. 
+Optionally, also output a FASTA database with the amino acid sequences, with each entry having
+its sequence as its name. 
 
 #### required arguments:
 
@@ -75,6 +77,7 @@ Merge multiple proteinlet databases into a single database.
 ### sixgill_makefasta
 
 Make a FASTA database containing the sequences (amino acid or nucleotide) from the proteinlets in a proteinlet database.
+The name of each entry is the same as the sequence.
 
 #### required arguments:
 
