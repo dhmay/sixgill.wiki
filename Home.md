@@ -6,7 +6,7 @@ The main Sixgill command is **sixgill_build**, which builds a metapeptide databa
 
 ## Database files
 
-Metapeptide databases are tab-delimited files, [bgzipped](http://manpages.ubuntu.com/manpages/raring/man1/bgzip.1.html) because the databases can be quite large. All of the commands described below take these compressed databases as input or produce them as output.
+Metapeptide databases are tab-delimited files, [bgzipped](http://manpages.ubuntu.com/manpages/raring/man1/bgzip.1.html) because the databases can be quite large. All of the commands described below take these compressed databases as input or produce them as output. We recommend using a '.tsv.gz' extension for metapeptide database files for clarity.
 
 ## Commands
 
