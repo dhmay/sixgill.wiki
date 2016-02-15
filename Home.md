@@ -83,11 +83,11 @@ The name of each entry is the same as the sequence.
 
 * input database file
 * --out: output fasta file
-
-#### optional arguments:
-
 * --type: type of fasta file to write. Must be one of:
   * aa: amino acid
   * ntsingle: a single nucleotide coding sequence for each entry
   * ntmulti: all coding sequences for each entry
+
+#### optional arguments:
+
 *  --debug:               Enable debug logging
