@@ -1,6 +1,4 @@
-**Sixgill** (Six-frame Genome-Inferred Libraries for LC-MS/MS) is a tool for using shotgun metagenomics sequencing reads to construct databases of 'metapeptides':
-short protein fragments for database search of LC-MS/MS metaproteomics data. A comprehensive set of 
-resources for building and using metapeptide databases is [here](http://noble.gs.washington.edu/proj/metapeptide/).
+**Sixgill** (Six-frame Genome-Inferred Libraries for LC-MS/MS) is a tool for using shotgun metagenomics sequencing reads to construct databases of **'metapeptides'**: short protein fragments for database search of LC-MS/MS metaproteomics data. A comprehensive set of resources for building and using metapeptide databases is [here](http://noble.gs.washington.edu/proj/metapeptide/).
 
 The main Sixgill command is **sixgill_build**, which builds a metapeptide database from files containing shotgun metagenomic sequencing reads and optional filtering criteria. We have also provided utilities for filtering metapeptide databases, merging multiple databases together, and building FASTA files from metapeptide databases.
 
