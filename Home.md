@@ -23,7 +23,7 @@ its sequence as its name.
 
 #### required arguments:
 
-*   --out: output file
+*   --out: output metapeptide database file
 * fastq files containing reads to translate
 
 #### optional arguments:
@@ -63,7 +63,7 @@ Merge multiple metapeptide databases into a single database.
 #### required arguments:
 
 * database files to merge
-* --out: output file
+* --out: output metapeptide database file
 
 #### optional arguments:
 
