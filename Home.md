@@ -32,6 +32,8 @@ its sequence as its name.
 *   --minlongesttryppeplen: minimum length of the longest tryptic peptide
 *   --maxreads: stop early if we hit this many reads (for testing)
 *   --minreadcount: minimum read count for each output
+*   --metagenefile: input MetaGene Annotator output file. Records must be in same linear order as reads in fastqfiles
+*   --minmetagenescore: minimum MetaGene score
 *   --outfasta: output protein fasta database file 
 *   --debug: Enable debug logging
 
@@ -52,6 +54,7 @@ Filter a metapeptide database.
 *  --minquality: minimum basecall quality
 *  --minlongesttryppeplen: minimum length of the longest tryptic peptide
 *  --maxmetapeptides: maximum number of metapeptides to write
+*  --minmetagenescore: minimum MetaGene score (-1 for none)
 *  --debug: Enable debug logging
 
 ### sixgill_merge
@@ -65,11 +68,6 @@ Merge multiple metapeptide databases into a single database.
 
 #### optional arguments:
 
-*  --minorflength: minimum ORF length
-*  --minaaseqlength: minimum AA sequence length
-*  --minqualscore: minimum base-call quality score over the length of the coding sequence
-*  --minreadcount: minimum read count
-*  --minlongesttryppeplen: minimum length of the longest tryptic peptide
 *  --debug:               Enable debug logging
 
 ### sixgill_makefasta
