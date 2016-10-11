@@ -4,7 +4,11 @@ The main Sixgill command is **sixgill_build**, which builds a metapeptide databa
 
 ## Database files
 
-Metapeptide databases are tab-delimited files, [bgzipped](http://manpages.ubuntu.com/manpages/raring/man1/bgzip.1.html) because the databases can be quite large. All of the commands described below take these compressed databases as input or produce them as output. We recommend using a '.tsv.gz' extension for metapeptide database files for clarity, e.g., 'metapeptides_BSt.tsv.gz'.
+Metapeptide databases are tab-delimited files. By default, they are [bgzipped](http://manpages.ubuntu.com/manpages/raring/man1/bgzip.1.html) because the databases can be quite large. All of the commands described below take these databases as input or produce them as output. 
+
+Whether or not an input database file is gzipped is automatically detected. Output database files will be gzipped unless the "--nogzipout" flag is specified.
+
+We recommend using a '.tsv.gz' extension for metapeptide database files for clarity, e.g., 'metapeptides_BSt.tsv.gz'.
 
 ## Commands
 
@@ -35,6 +39,7 @@ its sequence as its name.
 *   --metagenefile: input MetaGene Annotator output file. Records must be in same linear order as reads in fastqfiles
 *   --minmetagenescore: minimum MetaGene score
 *   --outfasta: output protein fasta database file 
+*   --nogzipout: write uncompressed database
 *   --debug: Enable debug logging
 
 ### sixgill_filter
@@ -55,6 +60,7 @@ Filter a metapeptide database.
 *  --minlongesttryppeplen: minimum length of the longest tryptic peptide
 *  --maxmetapeptides: maximum number of metapeptides to write
 *  --minmetagenescore: minimum MetaGene score (-1 for none)
+*  --nogzipout: write uncompressed database
 *  --debug: Enable debug logging
 
 ### sixgill_merge
@@ -68,6 +74,7 @@ Merge multiple metapeptide databases into a single database.
 
 #### optional arguments:
 
+*  --nogzipout: write uncompressed database
 *  --debug:               Enable debug logging
 
 ### sixgill_makefasta
